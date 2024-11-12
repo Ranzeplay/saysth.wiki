@@ -1,0 +1,1 @@
+Please follow the guide to upgrade mod version. There will be some additions, deletions, or even directory structure modifications.
